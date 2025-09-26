@@ -55,10 +55,8 @@ section {
   width: 1366px;
   padding: 50px 20px;
   position: relative;
-  background-image: url(/asset/background.jpg);
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
+  background: linear-gradient(rgba(14, 14, 77, 0.7), rgba(14, 14, 77, 0.9)),
+    url(../asset/background.jpg) center/cover no-repeat;
   align-items: center;
 }
 
