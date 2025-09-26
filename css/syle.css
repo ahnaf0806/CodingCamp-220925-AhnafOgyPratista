@@ -245,12 +245,12 @@ footer {
     justify-content: center;
   }
 
-  .hero {
+  section {
     margin-top: 100px;
     padding: 60px 15px;
   }
 
-  .hero h1 {
+  section h1 {
     font-size: 2rem;
   }
 
@@ -289,7 +289,7 @@ footer {
 }
 
 @media (max-width: 480px) {
-  .hero h1 {
+  section h1 {
     font-size: 1.6rem;
   }
 
