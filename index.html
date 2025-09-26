@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/syle.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img src="asset\logo.jpg" class="logo" />
+      <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="profile.html">Our Profile</a>
+        <a href="">Portofolio</a>
+        <a href="">Message Us</a>
+      </nav>
+    </div>
+
+    <section>
+      <h1 id="greeting">Hi, Welcome To Website</h1>
+      <p>Ini adalah website latihan pertama</p>
+    </section>
+
+    <div class="our-head">
+      <h2>Our HeadQuarter</h2>
+      <div class="kota">
+        <div class="konten-kota">
+          <div class="lingkaran"></div>
+          <p>Jakarta</p>
+        </div>
+        <div class="konten-kota">
+          <div class="lingkaran"></div>
+          <p>Bandung</p>
+        </div>
+        <div class="konten-kota">
+          <div class="lingkaran"></div>
+          <p>Surabaya</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="message-us">
+      <h2>Message Us</h2>
+      <form id="contactForm">
+        <label for="name">Nama:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="birthdate">Tanggal Lahir:</label>
+        <input type="date" id="birthdate" name="birthdate" required />
+
+        <label>Jenis Kelamin:</label>
+        <div class="gender">
+          <input
+            type="radio"
+            id="male"
+            name="gender"
+            value="Laki-Laki"
+            required
+          />
+          <label for="male">Laki-Laki</label>
+
+          <input type="radio" id="female" name="gender" value="Perempuan" />
+          <label for="female">Perempuan</label>
+        </div>
+
+        <label for="message">Pesan:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <div id="output" class="output-box">
+        <p><strong>Current time:</strong> <span id="currentTime"></span></p>
+        <p><strong>Nama:</strong> <span id="outputName">-</span></p>
+        <p>
+          <strong>Tanggal Lahir:</strong> <span id="outputBirthdate">-</span>
+        </p>
+        <p><strong>Jenis Kelamin:</strong> <span id="outputGender">-</span></p>
+        <p><strong>Pesan:</strong> <span id="outputMessage">-</span></p>
+      </div>
+    </div>
+
+    <footer>
+      <p>Created By Ahnaf Ogy Pratista</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

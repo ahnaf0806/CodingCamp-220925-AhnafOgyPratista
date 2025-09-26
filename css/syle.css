@@ -1,0 +1,319 @@
+* {
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background-color: #0c0c3d;
+  color: #f2f2f3;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  position: fixed;
+  background-color: #0e0e4d;
+}
+.header a {
+  font-size: 18px;
+  color: #f2f2f3;
+  transition: color 0.5s ease, backdrop-filter 0.3s ease;
+  -webkit-transition: color 0.5s ease, backdrop-filter 0.3s ease;
+  -moz-transition: color 0.5s ease, backdrop-filter 0.3s ease;
+  -ms-transition: color 0.5s ease, backdrop-filter 0.3s ease;
+  -o-transition: color 0.5s ease, backdrop-filter 0.3s ease;
+}
+
+.header a:hover {
+  color: #d67309;
+  backdrop-filter: blur(4px);
+}
+
+.header .logo {
+  width: 7%;
+  height: 7%;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.header .navbar {
+  display: flex;
+  gap: 40px;
+  justify-content: end;
+  font-size: 20px;
+}
+section {
+  margin: 120px 50px;
+  height: 578px;
+  width: 1366px;
+  padding: 50px 20px;
+  position: relative;
+  background-image: url(/asset/background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  align-items: center;
+}
+
+.our-head {
+  padding: 40px 30px;
+  text-align: left;
+  margin: 20px 0 0 20px;
+}
+
+.our-head h2 {
+  margin-bottom: 30px;
+}
+
+.our-head .kota {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap;
+}
+
+.our-head .kota .konten-kota {
+  text-align: center;
+}
+
+.lingkaran {
+  width: 80px;
+  height: 80px;
+  border: 2px solid#f2f2f3;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+
+.message-us {
+  padding: 40px 20px;
+  margin: 20px 0;
+}
+
+.message-us h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+#contactForm {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 15px;
+  align-items: center;
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+#contactForm label {
+  font-weight: bold;
+}
+
+#contactForm input,
+#contactForm textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#contactForm .gender {
+  display: flex;
+  gap: 15px;
+}
+
+#contactForm button {
+  grid-column: span 2;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#contactForm button:hover {
+  background-color: #d67309;
+  transition: 0.5s ease-in-out;
+  -webkit-transition: 0.5s ease-in-out;
+  -moz-transition: 0.5s ease-in-out;
+  -ms-transition: 0.5s ease-in-out;
+  -o-transition: 0.5s ease-in-out;
+}
+
+.output-box {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 4px;
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+.output-box p {
+  margin: 5px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.photo-banner {
+  height: 300px;
+  background: linear-gradient(rgba(14, 14, 77, 0.7), rgba(14, 14, 77, 0.9)),
+    url(../asset/background.jpg) center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 120px;
+  margin-bottom: 50px;
+}
+
+.banner-overlay h1 {
+  font-size: 2.5rem;
+  color: white;
+  text-align: center;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.about-section,
+.vision-mission {
+  padding: 50px 20px;
+  background: rgba(14, 14, 77, 0.4);
+  margin: 0 auto 40px;
+  max-width: 1000px;
+  border-radius: 12px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.about-section h2,
+.vision-mission h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #d67309;
+}
+
+.vm-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.vm-content h3 {
+  color: #d67309;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+.vm-content p,
+.vm-content ul {
+  color: #f2f2f3;
+  line-height: 1.7;
+}
+
+.vm-content ul {
+  padding-left: 20px;
+}
+
+.vm-content li {
+  margin-bottom: 10px;
+}
+@media (max-width: 768px) {
+  .header {
+    padding: 10px 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    margin-top: 100px;
+    padding: 60px 15px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  #contactForm {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .kota {
+    gap: 30px;
+  }
+
+  .lingkaran {
+    width: 60px;
+    height: 60px;
+  }
+
+  .photo-banner {
+    height: 220px;
+    margin-top: 100px;
+  }
+
+  .banner-overlay h1 {
+    font-size: 2rem;
+  }
+
+  .vm-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-section h2,
+  .vision-mission h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .our-head h2,
+  .message-us h2 {
+    font-size: 1.4rem;
+  }
+
+  .gender {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .photo-banner {
+    height: 180px;
+  }
+
+  .banner-overlay h1 {
+    font-size: 1.6rem;
+  }
+
+  .about-section,
+  .vision-mission {
+    padding: 30px 15px;
+  }
+}
